@@ -1,0 +1,1 @@
+Plus Jakarta Sans, Fraunces and Space Grotesk, latin subsets, from Google Fonts. Licensed under the SIL Open Font License 1.1 (https://openfontlicense.org). Hosted locally so the page needs no outside font service.

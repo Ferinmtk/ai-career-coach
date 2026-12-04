@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Career Coach student chat">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src data:; connect-src https:; base-uri 'none'; form-action 'none'">
+<title>Career Coach</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="themes.css?v=4">
+<link rel="stylesheet" href="layouts.css?v=5">
+<script type="module" src="app.js?v=19"></script>
+</head>
+<body class="is-welcome">
+<header>
+  <span class="logo" aria-hidden="true"></span>
+  <div class="brand">
+    <h1>Career Coach</h1>
+    <span class="brand-sub">Your next step, made for you</span>
+  </div>
+  <span class="tag" id="mockTag" hidden>Mock</span>
+  <span class="spacer"></span>
+  <button type="button" class="ghost" id="restart">Try a different path</button>
+</header>
+
+<div class="shell">
+<aside class="journey" aria-label="Your journey">
+  <section class="panel">
+    <h2 class="panel-title">Your journey</h2>
+    <div class="ring-row">
+      <div class="ring" id="ring"><span id="ringText">0%</span></div>
+      <p class="journey-status" id="journeyStatus">Tap Let's start to begin.</p>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </section>
+  <section class="panel">
+    <h2 class="panel-title">Your answers</h2>
+    <ul class="answers" id="answers"><li class="empty">Your answers will show here.</li></ul>
+  </section>
+  <section class="panel">
+    <h2 class="panel-title">Five paths</h2>
+    <ul class="paths" id="paths">
+      <li data-path="trade" class="i-trade">Trade or apprenticeship</li>
+      <li data-path="school" class="i-school">School or certificate</li>
+      <li data-path="mission" class="i-mission">Mission first</li>
+      <li data-path="job" class="i-job">A job now</li>
+      <li data-path="move" class="i-move">Move up or change careers</li>
+    </ul>
+  </section>
+  <p class="privacy">Private by design. We never ask for your name, phone, address or school.</p>
+</aside>
+<div class="chat">
+<div class="progress" id="progress" hidden>
+  <div class="progress-inner">
+    <span class="progress-label" id="progressLabel"></span>
+    <div class="progress-track" id="progressBar" role="progressbar" aria-label="Question progress" aria-valuemin="0">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+</div>
+
+<main id="log" role="log" aria-live="polite" aria-label="Conversation" tabindex="-1"></main>
+
+<footer>
+  <div class="attach" id="attach" hidden>
+    <button type="button" class="ghost" id="attachBtn">Attach your resume</button>
+    <input type="file" id="fileInput" hidden accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/jpeg,image/png">
+    <p class="attach-error" id="attachError" role="alert"></p>
+  </div>
+  <form id="form" autocomplete="off">
+    <div class="inner">
+      <label for="input" class="sr-only">Your message</label>
+      <textarea id="input" rows="1" maxlength="2000" placeholder="Or type here"></textarea>
+      <button type="submit" class="primary" id="send">Send</button>
+    </div>
+  </form>
+  <p class="note">AI can make mistakes. Check important details with a parent, guardian or advisor.</p>
+</footer>
+</div>
+</div>
+<noscript><p class="note">This page needs JavaScript to run.</p></noscript>
+</body>
+</html>
